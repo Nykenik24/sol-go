@@ -1,0 +1,317 @@
+[
+  {
+    "file": "csrc/shim_test.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "csrc/shim_test.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/enum.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/enum.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/error.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/error.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/format/format.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/format/format.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/format/text.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/format/text.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/format/writer.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/format/writer.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/lexer/helpers.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/lexer/helpers.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/lexer/lexer.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/lexer/lexer.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/lexer/numbers.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/lexer/numbers.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/parser/array.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/parser/array.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/parser/helpers.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/parser/helpers.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/parser/object.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/parser/object.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/parser/parser.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/parser/parser.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/value/array.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/value/array.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/value/copy.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/value/copy.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/value/free.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/value/free.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/value/get.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/value/get.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/value/memory.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/value/memory.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/value/new.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/value/new.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/value/object.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/value/object.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  },
+  {
+    "file": "third_party/sol/src/value/set.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-g",
+      "-fsanitize=address",
+      "-Ithird_party/sol/src",
+      "-Icsrc",
+      "third_party/sol/src/value/set.c",
+      "-o",
+      "build/asan"
+    ],
+    "directory": "/home/landrei/Coding/Contrib/spelis-sol/sol-go",
+    "output": "build/asan"
+  }
+]

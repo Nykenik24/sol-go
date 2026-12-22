@@ -1,0 +1,4 @@
+-xc
+-std=gnu11
+-Ithird_party/sol/src
+-Icsrc

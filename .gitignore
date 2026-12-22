@@ -1,0 +1,6 @@
+/build/
+*.test
+*.out
+*.zip
+
+# internal/raw/sol.wasm is intentionally committed: go get cannot build it.
