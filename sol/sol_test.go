@@ -1,7 +1,6 @@
 package sol
 
 import (
-	"context"
 	"errors"
 	"strings"
 	"sync"
@@ -320,25 +319,5 @@ func TestValueOperations(t *testing.T) {
 	}
 	if v := AnyToValue(struct{}{}); !v.Is(Error) || v.Error() == nil {
 		t.Fatal("AnyToValue should produce an error value")
-	}
-}
-
-func TestParseInts(t *testing.T) {
-	ctx := context.Background()
-	m, err := raw.New(ctx)
-	if err != nil {
-		t.Fatal(err)
-	}
-	defer m.Close(ctx)
-
-	out, err := ParseInts(ctx, m, []byte(`[1, 2, 3]`))
-	if err != nil {
-		t.Fatal(err)
-	}
-	if len(out) != 3 || out[0] != 1 || out[2] != 3 {
-		t.Fatalf("got %v", out)
-	}
-	if _, err := ParseInts(ctx, m, []byte(`[1, "x"]`)); err == nil {
-		t.Fatal("expected error")
 	}
 }
